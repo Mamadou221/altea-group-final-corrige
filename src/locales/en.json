@@ -1,0 +1,67 @@
+{
+  "site": {
+    "title": "Altea Group",
+    "tagline": "Elevating your projects to excellence"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "immobilier": "Real Estate",
+    "tourisme": "Tourism",
+    "about": "About",
+    "contact": "Contact",
+    "import_export": "Import / Export"
+  },
+  "services": {
+    "subtitle": "Integrated and reliable solutions.",
+    "immobilier": {
+      "title": "Real Estate",
+      "short": "Complete support: buying, selling, management.",
+      "long": "We support you from A to Z: advice, transactions, rental management, development and co-ownership. Our team secures your investments and maximizes value."
+    },
+    "construction": {
+      "title": "Construction",
+      "short": "Turnkey projects, strict quality control.",
+      "long": "From design to completion, we manage project ownership, structural works, finishing, and renovations with strict oversight and international standards."
+    },
+    "import_export": {
+      "title": "Import / Export",
+      "short": "Import/export of goods of all kinds (cars prioritized).",
+      "long": "Specialized in international trade, we facilitate import/export of vehicles, spare parts and diverse goods. We handle sourcing, logistics, customs and delivery."
+    },
+    "agronomie": {
+      "title": "Agronomy & Tourism",
+      "short": "Sustainable agricultural projects, local experiences.",
+      "long": "We develop innovative and sustainable agricultural projects, from technical advice to commercialization, while promoting local tourism and cultural exchange."
+    }
+  },
+  "about": {
+    "title": "About",
+    "lead": "Altea Group is a multidisciplinary group based in Senegal, committed to excellence and transparency.",
+    "values": {
+      "expertise": "Expertise",
+      "quality": "Quality",
+      "trust": "Trust"
+    },
+    "body": "We bring together expertise in real estate, construction, international trade and agricultural development to deliver turnkey solutions to our clients."
+  },
+  "projects": {
+    "title": "Projects",
+    "lead": "Examples of completed works and ongoing projects."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Let's discuss your project.",
+    "form": {
+      "name": "Full name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Send"
+    }
+  },
+  "buttons": {
+    "learn_more": "Learn more →",
+    "show_less": "Show less ↑",
+    "view_more": "View more"
+  }
+}
